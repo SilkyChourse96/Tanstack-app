@@ -1,0 +1,39 @@
+.pageHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.refreshButton {
+  min-width: 100px;
+  padding: 8px 12px;
+}
+
+.pagination {
+  margin-top: 16px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.paginationInfo {
+  margin: 0 8px;
+}
+
+.loadingIndicator {
+  margin-left: 8px;
+  color: #666;
+}
+
+.avatarImage {
+  border-radius: 6px;
+}
+
+.characterLink {
+  color: #0366d6;
+  text-decoration: none;
+}
+
+.characterLink:hover {
+  text-decoration: underline;
+}

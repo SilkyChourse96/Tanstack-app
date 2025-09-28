@@ -1,0 +1,11 @@
+.rootLayout {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.notFound {
+  text-align: center;
+  padding: 40px 20px;
+  color: #666;
+}
